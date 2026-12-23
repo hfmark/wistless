@@ -10,7 +10,7 @@ import os, sys
 # duckdb and queries
 ########################################################################
 
-dbname = "hacker_abqtz"
+dbname = "wistless_abqtz"
 
 def pt_select(cursor,pt,tofit,return_and=True):
     """ get ip or it values 

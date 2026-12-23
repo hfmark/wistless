@@ -10,7 +10,7 @@ from utils import *
 from streamlit.connections import ExperimentalBaseConnection
 from streamlit.runtime.caching import cache_data
 
-dbname = "hacker_abqtz"
+dbname = "wistless_abqtz"
 
 st.set_page_config(page_title="wistless", page_icon=":duck:")
 
